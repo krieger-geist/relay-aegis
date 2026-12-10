@@ -1,15 +1,15 @@
 # Nightly chaos trend
 
 Every night CI breaks a real Kubernetes workload on kind in 5 ways and measures, from outside RELAY,
-how long detection and healing took. Last 25 run(s) of 25 recorded; latest 2026-12-09T06:02Z.
+how long detection and healing took. Last 26 run(s) of 26 recorded; latest 2026-12-10T09:54Z.
 
 | Failure | Expected action | Runs | Healed | Median detect | Median outage | Median healed after |
 |---|---|---|---|---|---|---|
-| All pods stuck | RESTART_CONTAINER | 25 | 25 of 25 | 3.0 s | 9.4 s | 12.4 s |
-| Bad image rollout | ROLLOUT_UNDO | 25 | 25 of 25 | 4.2 s | not measured | 6.0 s |
-| Crashing rollout | ROLLOUT_UNDO | 25 | 25 of 25 | 1.0 s | not measured | 9.4 s |
-| One bad pod of three | DELETE_POD | 25 | 25 of 25 | 9.2 s | 1.2 s | 12.1 s |
-| Scaled to zero | SCALE_WORKLOAD | 25 | 25 of 25 | 2.9 s | 10.5 s | 13.6 s |
+| All pods stuck | RESTART_CONTAINER | 26 | 26 of 26 | 3.1 s | 9.4 s | 12.4 s |
+| Bad image rollout | ROLLOUT_UNDO | 26 | 26 of 26 | 4.3 s | not measured | 6.5 s |
+| Crashing rollout | ROLLOUT_UNDO | 26 | 26 of 26 | 0.9 s | not measured | 9.4 s |
+| One bad pod of three | DELETE_POD | 26 | 26 of 26 | 9.2 s | 1.2 s | 12.1 s |
+| Scaled to zero | SCALE_WORKLOAD | 26 | 26 of 26 | 2.9 s | 10.4 s | 13.2 s |
 
 ## Runs that did not heal
 
@@ -19,8 +19,8 @@ None in this window.
 
 | Failure | Detect | Outage | Healed after | Result |
 |---|---|---|---|---|
-| All pods stuck | 2.5 s | 9.3 s | 12.4 s | healed |
-| Bad image rollout | 1.3 s | none | 4.0 s | healed |
-| Crashing rollout | 8.2 s | none | 10.0 s | healed |
-| One bad pod of three | 12.2 s | 2.4 s | 14.7 s | healed |
-| Scaled to zero | 2.3 s | 11.4 s | 12.3 s | healed |
+| All pods stuck | 3.2 s | 9.3 s | 12.3 s | healed |
+| Bad image rollout | 6.2 s | none | 8.6 s | healed |
+| Crashing rollout | 0.2 s | none | 8.8 s | healed |
+| One bad pod of three | 8.7 s | 1.2 s | 11.2 s | healed |
+| Scaled to zero | 2.1 s | 9.4 s | 12.3 s | healed |
