@@ -204,3 +204,8 @@ date,scenario,expected_action,detect_s,outage_s,healed_s,result
 2026-12-26T01:32Z,Crashing rollout,ROLLOUT_UNDO,0.4,,9.6,healed
 2026-12-26T01:32Z,One bad pod of three,DELETE_POD,10.3,2.3,12.1,healed
 2026-12-26T01:32Z,Scaled to zero,SCALE_WORKLOAD,2.1,10.2,13.4,healed
+2026-12-27T00:59Z,All pods stuck,RESTART_CONTAINER,4.2,11.9,15.4,healed
+2026-12-27T00:59Z,Bad image rollout,ROLLOUT_UNDO,4.9,,7.4,healed
+2026-12-27T00:59Z,Crashing rollout,ROLLOUT_UNDO,0.1,,8.7,healed
+2026-12-27T00:59Z,One bad pod of three,DELETE_POD,7.9,1.5,11.1,healed
+2026-12-27T00:59Z,Scaled to zero,SCALE_WORKLOAD,1.7,9.4,13.2,healed
